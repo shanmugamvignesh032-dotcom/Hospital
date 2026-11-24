@@ -1,29 +1,87 @@
-# Hospital This project is part of a 30-day SQL micro-course challenge. It focuses on analyzing hospital data to uncover patterns related to patient volume, departmental performance, and medical expenses using SQL queries.
+# Hospital Data Analysis
 
-📌 Project Overview
-This case study involves performing data analysis on hospital records to answer real-world business questions using SQL.
-The queries are designed to be simple, clean, and easy to understand, making them accessible for stakeholders and learners alike.
+## Project Overview
+This project focuses on analyzing hospital data to explore healthcare operations, patient statistics, department-wise performance, and medical expenses. The dataset contains information about hospitals, locations, departments, doctors, patients, admission dates, discharge dates, and medical expenses.
 
-🧠 Key Insights Extracted
-Total and average number of patients across hospitals
-Most visited departments and busiest cities
-Monthly medical expenses breakdown
-Longest hospital stays and average duration by department
-Hospitals with highest expenses
-Department with the lowest number of patients
-📁 Files Included
-Hospital_Dataset.xlsx – Raw hospital data used for SQL queries
-SQL_Assignment_Solutions.pdf – PDF containing 10 SQL queries and answers
-🛠 Tools Used
-SQL (PostgreSQL / MySQL-style queries)
-Excel (for initial data review)
-PDF for structured output documentation
-🧾 Sample Query
--- Top 3 Departments with the Highest Number of Patients
-SELECT department, SUM(patients_count) AS total_patients
-FROM hospital
-GROUP BY department
-ORDER BY total_patients DESC
-LIMIT 3;
-🔍 Project Purpose
-This assignment was completed as part of a learning challenge and demonstrates how SQL can be applied to analyze real-world healthcare data. The queries are structured to be beginner-friendly while solving meaningful business questions.
+## Dataset Information
+- **File:** `Hospital_Dataset (1).xlsx`
+- **Sheet:** `Hospital_Data`
+- **Records:** 100 rows
+- **Features:** 8 columns
+
+### Dataset Columns
+| Column | Description |
+|---|---|
+| Hospital Name | Name of the hospital |
+| Location | Hospital location |
+| Department | Medical department |
+| Doctors Count | Number of doctors |
+| Patients Count | Number of patients |
+| Admission Date | Patient admission date |
+| Discharge Date | Patient discharge date |
+| Medical Expenses | Medical expenses recorded |
+
+## Project Objectives
+- Analyze hospital and department-wise data.
+- Explore the distribution of doctors and patients.
+- Examine medical expenses across hospitals and departments.
+- Analyze patient admission and discharge dates.
+- Identify patterns and insights from hospital operations.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+- Excel
+
+## Project Workflow
+1. Data loading and inspection
+2. Data cleaning and preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Statistical analysis
+5. Data visualization
+6. Insights and conclusions
+
+## Repository Structure
+```text
+Hospital-Data-Analysis/
+│
+├── Hospital_Dataset (1).xlsx
+├── EDA.ipynb
+└── README.md
+```
+
+## How to Run the Project
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/your-repository-name.git
+   ```
+
+2. Navigate to the project folder:
+   ```bash
+   cd your-repository-name
+   ```
+
+3. Install the required libraries:
+   ```bash
+   pip install pandas numpy matplotlib seaborn openpyxl jupyter
+   ```
+
+4. Launch Jupyter Notebook:
+   ```bash
+   jupyter notebook
+   ```
+
+5. Open `EDA.ipynb` and run the cells.
+
+## Author
+**S VIGNESH**
+
+Aspiring Data Analyst interested in Python, data analytics, and extracting meaningful insights from real-world datasets.
+
+## Conclusion
+This project demonstrates how exploratory data analysis can be used to understand hospital operations, patient distribution, department performance, and medical expenses through data-driven insights.
